@@ -1,0 +1,6 @@
+data,tipo,valor,categoria,descricao
+2026-11-05,receita,3000.00,Salário,Salário mensal
+2026-11-06,despesa,120.00,Alimentação,Supermercado
+2026-11-20,despesa,80.00,Alimentação,Feira
+2026-12-02,despesa,200.00,Transporte,Combustível
+2026-12-05,receita,350.00,Freelance,Projeto pequeno

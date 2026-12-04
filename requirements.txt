@@ -1,0 +1,3 @@
+# O projeto usa apenas a biblioteca padrão do Python.
+# pytest é necessário somente para rodar os testes.
+pytest
